@@ -1,0 +1,30 @@
+{
+  "schemaVersion": 1,
+  "id": "auroragamma",
+  "version": "${version}",
+
+  "name": "AuroraGamma",
+  "description": "Client-side gamma/brightness mod controlled by server plugin via Plugin Messaging Channel.",
+  "authors": ["Server"],
+
+  "license": "MIT",
+
+  "environment": "client",
+  "entrypoints": {
+    "client": [
+      "com.auroragamma.AuroraGamma"
+    ]
+  },
+
+  "mixins": [
+    "auroragamma.mixins.json"
+  ],
+
+  "accessWidener": "auroragamma.accesswidener",
+
+  "depends": {
+    "minecraft": ">=1.21.11",
+    "fabricloader": ">=0.16.0",
+    "fabric-api": "*"
+  }
+}
